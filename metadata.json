@@ -1,0 +1,5 @@
+{
+  "name": "Borsa - Expense Manager",
+  "description": "A modern, Ethiopia-first expense management app supporting both Ethiopian and Gregorian calendars, multi-account tracking, and smart budgeting.",
+  "requestFramePermissions": []
+}
